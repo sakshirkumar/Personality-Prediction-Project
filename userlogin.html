@@ -3,39 +3,40 @@
 <head>
 	<title>INDEX</title>
 	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
-	<link rel="stylesheet" type="text/css" href="front.css">
+	<link rel="stylesheet" type="text/css" href="css/front.css">
 </head>
 <body>
 
-<div class="topnav">
-  
+<div class="topnav">  
   <a href="#user">User Login</a>
   <a href="#admin">Admin Login</a>
-
 </div>
+
 <div id="img-container">
 	<div class="img">
-	<img src="Capture3.png">
+		<img src="Capture3.png">
+	</div>	
 </div>
 
-
-</div>
-
+<div class="container">
 <form>
-<div class="login container">
+<div class="login">
+	<h1 class="text-center">User Login</h1>
 	<div class="form-group">
-<label><b>User Login</b></label><br>
-<input type="text" name="admin" size="25" placeholder="Username">
-</div>
-<div class="form-group">
-<label></label>
-<input type="Password" name="password" size="25" placeholder="Password">
-</div>
-<button type="submit" class="btn btn-success">Submit</button>
-
-
+		<label>Username</label>
+		<input type="text" name="admin" placeholder="Username">
+	</div>
+	<div class="form-group">
+		<label>Password</label>
+		<input type="Password" name="password" placeholder="Password">
+	</div>
+	<a href="candidateForm.php">Not Registered?</a>
+	
+		<button id="userloginBtn" type="submit" class="btn btn-info">Submit</button>
 </div>
 </form>
+</div>
+
 <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
 <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js" integrity="sha384-OgVRvuATP1z7JjHLkuOU7Xw704+h835Lr+6QL9UvYjZE3Ipu6Tp75j7Bh/kR0JKI" crossorigin="anonymous"></script>

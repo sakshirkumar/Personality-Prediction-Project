@@ -8,7 +8,7 @@
 <body>
 
 <div class="topnav">
-  <a href="#user">User Login</a>
+  <a href="userlogin.html">User Login</a>
   <a href="#admin">Admin Login</a>
 </div>
 
@@ -31,9 +31,9 @@
 			</div>
 			<div class="form-group">
 				<label>Gender:</label>
-				<input type="radio" name="gender" value="M">
+				<input type="radio" name="gender" value="M" id="male">
 				<label for="male">Male</label>
-				<input type="radio" name="gender" value="F">
+				<input type="radio" name="gender" value="F" id="female">
 				<label for="female">Female</label>
 			</div>
 
@@ -48,7 +48,8 @@
 			</div>
 			<div class="form-group">
 				<label>Experience: </label>
-					<select id="experience" name="exp" id="exp"> 
+					<select id="experience" name="exp">
+					  <option>Select an Option</option> 
 					  <option value="0">0 </option>
 					  <option value="1">1 Year</option>
 					  <option value="2">2 Years </option>
@@ -87,9 +88,10 @@
 				<label>Password:</label>
 				<input type="Password" name="password" size="30" id="password">
 			</div>
-			<button type="submit" class="btn btn-success">Submit
+			<a href="userlogin.html">Sign In</a>
+			<button id="candidateBtn" type="submit" class="btn btn-success">Submit
 				</button>
-	</div>
+	</div>			
 </form>
 </div>
 
