@@ -173,12 +173,13 @@ form #userloginBtn {
 /***********************start of jobdetails.html****************/
 
 #jobDetails {
+  display: flex;
   width: 800px;
-  background-color: red;
 }
 
 #jobDetails form {
   display: flex;
+  flex-direction: column;
   margin: 20px auto 20px auto;
   padding: 60px 10px 20px 50px;
   width: 800px;
