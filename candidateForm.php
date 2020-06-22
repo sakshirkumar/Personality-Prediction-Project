@@ -3,37 +3,34 @@
 <head>
 	<title>Candidate Form</title>
 	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
-	<link rel="stylesheet" type="text/css" href="front.css">
+	<link rel="stylesheet" type="text/css" href="css/front.css">
 </head>
 <body>
-	<div class="topnav">
-  
+
+<div class="topnav">
   <a href="#user">User Login</a>
   <a href="#admin">Admin Login</a>
-
 </div>
+
 <div id="img-container">
 	<div class="img">
 	<img src="Capture3.png">
 </div>
-
 </div>
 
 <div class="container">
 <form action="insertCandidate.php" method="post">
 	<div class="details">
-		<div class="row">
 			<div class="form-group">
 				<label>First Name: </label>
-				<input type="text" name="fname" size="11" required placeholder="firstname">
+				<input type="text" name="fname" size="11" required placeholder="Enter Your First Name" id="fname">
 			</div>
 			<div class="form-group">
 				<label>Last Name:</label>
-				<input type="text" name="lname" size="11" required placeholder="lastname">
+				<input type="text" name="lname" size="11" required placeholder="Enter Your Last Name" id="lname">
 			</div>
-		</div>
 			<div class="form-group">
-				<label>Gender:&nbsp</label>
+				<label>Gender:</label>
 				<input type="radio" name="gender" value="M">
 				<label for="male">Male</label>
 				<input type="radio" name="gender" value="F">
@@ -41,16 +38,17 @@
 			</div>
 
 			<div class="form-group">
-				<label>Email-ID</label>
-				<input type="email" name="eid">
+				<label>Email:</label>
+				<input type="email" name="eid" id="eid" placeholder="Enter Your Email ID">
 			</div>
+
 			<div class="form-group">
-				<label>Phone-Number</label>
-				<input type="Phone-Number" name="num">
+				<label>Phone:</label>
+				<input type="Phone-Number" name="num" id="num" placeholder="Your Number">
 			</div>
 			<div class="form-group">
 				<label>Experience: </label>
-					<select id="experience" name="exp"> 
+					<select id="experience" name="exp" id="exp"> 
 					  <option value="0">0 </option>
 					  <option value="1">1 Year</option>
 					  <option value="2">2 Years </option>
@@ -68,28 +66,33 @@
 				</div>
 			<div class="form-group">
 				<label>Qualification: </label>
-				<input type="text" name="qualification" size="50">
+				<input type="text" name="qualification" size="50" id="qualification">
 			</div>
 			<div class="form-group">
 				<label>Designation: </label>
-					<select id="designation" name="designation">
+					<select id="designation" name="designation" id="designation">
+					  <option value="">Select an Option</option>
 					  <option value="developer">Developer</option>
 					  <option value="digital marketing">Digital Marketing</option>
 					  <option value="software testing">Software Testing</option>
 					</select>
 			</div>
+
 			<div class="form-group">
 				<label>Username: </label>
-				<input type="text" name="username" size="40">
+				<input type="text" name="username" size="40" id="username">
 			</div>
-				<div class="form-group">
-					<label>Password:</label>
-					<input type="Password" name="password" size="30">
-				</div>
-				<button type="submit" class="btn btn-success">Submit</button>
-</div>
+
+			<div class="form-group">
+				<label>Password:</label>
+				<input type="Password" name="password" size="30" id="password">
+			</div>
+			<button type="submit" class="btn btn-success">Submit
+				</button>
+	</div>
 </form>
 </div>
+
 <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
 <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js" integrity="sha384-OgVRvuATP1z7JjHLkuOU7Xw704+h835Lr+6QL9UvYjZE3Ipu6Tp75j7Bh/kR0JKI" crossorigin="anonymous"></script>
