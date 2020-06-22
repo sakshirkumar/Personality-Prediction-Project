@@ -64,10 +64,38 @@
 }
 
 #eid {
-  margin-left: 40px;
-  width: 67%;
+  margin-left: 60px;
+  width: 60%;
 }
 
+#num {
+  margin-left: 54px;
+  width: 60%;
+} 
+
+#exp {
+  margin-left: 60px;
+  width: 60%;
+}
+
+#qualification {
+  margin-left: 5px;
+  width: 60%;
+}
+
+#designation {
+  margin-left: 11px;
+  width: 60%;
+}
+
+#username {
+  margin-left: 27px;
+  width: 60%;
+}
+#password {
+  margin-left: 32px;
+  width: 60%;
+}
 /**************End of candidatePage.php**************************/
 
 .login{
