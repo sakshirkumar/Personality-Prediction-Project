@@ -181,8 +181,8 @@ form #userloginBtn {
   display: flex;
   flex-direction: column;
   margin: 20px auto 20px auto;
-  padding: 60px 10px 20px 50px;
-  width: 800px;
+  padding: 20px 0 20px 0;
+  width: 550px;
   font-size: 1.5em;
   /*background-color: lightgray;*/
   border-radius: 10px;
@@ -190,19 +190,46 @@ form #userloginBtn {
 }
 
 #jobDetails h3 {
-  margin-bottom: 20px;
+  font-size: 1.5em;
+  margin-bottom: 5px;
 }
 
-#jobDetails #name {
-  width: 60%;
-  margin-left: 70px;
+#jobDetails hr {
+  color: black;
+  border: 1.5px solid black;
+  width: 100%;
 }
+
+#jobDetails .form-group {
+  padding-left: 90px;
+}
+
+
+
+#jobDetails #name {
+  width: 45%;
+  margin-left: 80px;
+}
+
 
 #jobDetails #designation {
   margin-left: 20px;
-  width: 20%;
+  width: 45%;
 }
 
+#jobDetails #salary {
+  width: 45%;
+  margin-left: 82px;
+}
 
+#jobDetails #place {
+  width: 45%;
+  margin-left: 88px;
+}
+
+#jobDetails button{
+  width: 35%;
+  margin-left: 200px;
+}
 
 /**********************End of jobdetails.html*********************/
