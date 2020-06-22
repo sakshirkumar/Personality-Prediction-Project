@@ -98,6 +98,26 @@
   width: 60%;
 }
 
+#num {
+  margin-left: 54px;
+  width: 60%;
+} 
+
+#exp {
+  margin-left: 60px;
+  width: 60%;
+}
+
+#qualification {
+  margin-left: 5px;
+  width: 60%;
+}
+
+#designation {
+  margin-left: 11px;
+  width: 60%;
+}
+
 #username {
   margin-left: 27px;
   width: 60%;
@@ -113,6 +133,7 @@ form #candidateBtn {
   /*advanced css ignore*/
   transform: translate(-50%);
 }
+
 /**************End of candidatePage.php**************************/
 
 /******************userlogin.html********************************/
