@@ -14,13 +14,15 @@
 
 <div id="img-container">
 	<div class="img">
-	<img src="Capture3.png">
-</div>
+		<img src="Capture3.png">
+	</div>
 </div>
 
-<div class="container" id="cadidateForm">
-<form action="insertCandidate.php" method="post">
-	<div class="details">
+<div class="container" id="candidateForm">
+
+	<form action="insertCandidate.php" method="post">
+			<h3 class="text-center">Registration Form</h3>
+
 			<div class="form-group">
 				<label>First Name: </label>
 				<input type="text" name="fname" size="11" required placeholder="Enter Your First Name" id="fname">
@@ -91,7 +93,7 @@
 			<a href="userlogin.html">Sign In</a>
 			<button id="candidateBtn" type="submit" class="btn btn-success">Submit
 				</button>
-	</div>			
+				
 </form>
 </div>
 
