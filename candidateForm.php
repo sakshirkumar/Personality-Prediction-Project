@@ -18,7 +18,7 @@
 </div>
 </div>
 
-<div class="container">
+<div class="container" id="cadidateForm">
 <form action="insertCandidate.php" method="post">
 	<div class="details">
 			<div class="form-group">
