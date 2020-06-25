@@ -14,7 +14,7 @@
 
 <div id="img-container">
 	<div class="img">
-		<img src="Capture3.png">
+		<img src="pptcva.png">
 	</div>
 </div>
 
@@ -51,7 +51,7 @@
 			<div class="form-group">
 				<label>Experience: </label>
 					<select id="experience" name="exp">
-					  <option>Select an Option</option> 
+					  <option>---select---</option> 
 					  <option value="0">0 </option>
 					  <option value="1">1 Year</option>
 					  <option value="2">2 Years </option>
@@ -74,7 +74,7 @@
 			<div class="form-group">
 				<label>Designation: </label>
 					<select id="designation" name="designation" id="designation">
-					  <option value="">Select an Option</option>
+					  <option value="">---select---</option>
 					  <option value="developer">Developer</option>
 					  <option value="digital marketing">Digital Marketing</option>
 					  <option value="software testing">Software Testing</option>

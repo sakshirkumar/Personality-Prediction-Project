@@ -1,4 +1,5 @@
-@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap');
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 
 /*********************candidateForm.php*****************************************/
 
@@ -198,6 +199,14 @@
   width: 50%;
 }
 
+#sign a {
+  font-size: 0.7em;
+}
+
+/*#user p{
+  font-size: 0.7em;
+}*/
+
 #userLogin button {
   margin-left: 180px;
   width: 40%;
@@ -296,3 +305,77 @@
   list-style-type: none;
 }
 /**********************End of aptitudeTestform.php**********************/
+
+/**********************PersonalityTestform.php**********************/
+#personalityTestForm {
+  font-family: 'Lato', sans-serif;
+  display: flex;
+  flex-direction: column;
+  width: 800px;
+}
+
+#personalityTestForm h3 {
+  font-size: 2em;
+  margin-top: 20px;
+}
+
+#personalityTestForm form {
+  display: flex;
+  flex-direction: column;
+  margin: 20px 20px 10px 0px;
+  padding: 20px 10px 20px 10px;
+  /*justify-content: flex-start;*/
+  /*padding-left: 0px;*/
+  border: 2px solid black;
+}
+
+#personalityTestForm label{
+  font-size: 1.2em;
+}
+
+#personalityTestForm ol {
+  list-style-type: none;
+}
+
+/**********************End of personalityTestform.php**********************/
+
+/**********************technicalTestform.php**********************/
+#technicalTestForm {
+  font-family: 'Lato', sans-serif;
+  display: flex;
+  flex-direction: column;
+  width: 800px;
+}
+
+#technicalTestForm h3 {
+  font-size: 2em;
+  margin-top: 20px;
+}
+
+#technicalTestForm form {
+  display: flex;
+  flex-direction: column;
+  margin: 20px 20px 10px 0px;
+  padding: 20px 10px 20px 10px;
+  /*justify-content: flex-start;*/
+  /*padding-left: 0px;*/
+  border: 2px solid black;
+}
+
+#technicalTestForm label{
+  font-size: 1.2em;
+}
+
+#technicalTestForm ol {
+  list-style-type: none;
+}
+
+/**********************End of technicalTestform.php**********************/
+/**********************End of prefferedcv.html**********************/
+
+#jid {
+  width: 45%;
+  margin-left: 82px;
+}
+
+/**********************End of prefferedcv.html**********************/

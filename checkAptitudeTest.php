@@ -7,11 +7,11 @@ $q2=$_POST["q2"];
 $q3=$_POST["q3"];
 $q4=$_POST["q4"];
 $q5=$_POST["q5"];
-// $q6=$_POST["q6"];
-// $q7=$_POST["q7"];
-// $q8=$_POST["q8"];
-// $q9=$_POST["q9"];
-// $q10=$_POST["q10"];
+$q6=$_POST["q6"];
+$q7=$_POST["q7"];
+$q8=$_POST["q8"];
+$q9=$_POST["q9"];
+$q10=$_POST["q10"];
 
 $sql = "Select answer from aptitudetest";
 
@@ -37,6 +37,26 @@ while ($row = $res->fetch_assoc())
 		$marks++;
 	}
 	else if($row["answer"]==$q5)
+	{
+		$marks++;
+	}
+	else if($row["answer"]==$q6)
+	{
+		$marks++;
+	}
+	else if($row["answer"]==$q7)
+	{
+		$marks++;
+	}
+	else if($row["answer"]==$q8)
+	{
+		$marks++;
+	}
+	else if($row["answer"]==$q9)
+	{
+		$marks++;
+	}
+	else if($row["answer"]==$q10)
 	{
 		$marks++;
 	}

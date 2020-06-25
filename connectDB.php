@@ -1,5 +1,5 @@
 <?php
-$conn=mysqli_connect("localhost","root","","sakshi-project");
+$conn=mysqli_connect("localhost","root","","project");
 if(!$conn)
 	echo"Error in Connection";
 ?>

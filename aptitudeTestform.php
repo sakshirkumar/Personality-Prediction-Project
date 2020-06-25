@@ -14,7 +14,7 @@
 </div>
 <div id="img-container">
 	<div class="img">
-	<img src="Capture3.png">
+	<img src="pptcva.png">
 </div>
 
 </div>
