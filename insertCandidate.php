@@ -28,13 +28,13 @@ if(mysqli_query($conn,$sql))
 		$candidateID = $row["candidateID"];
 	}
 
-	$_SESSION["candidateID"]=$candidateID;
-	$_SESSION["designation"]=$designation;
+	
 
 
 	//echo $_SESSION["candidateID"] ;
 
-	header("Location: aptitudeTestform.php");
+	// header("Location: aptitudeTestform.php");
+	header("Location: userlogin_view.php");
 }
 else
 	echo"Error".mysqli_error($conn);

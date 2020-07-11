@@ -6,7 +6,7 @@
 	
 	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
 	<link href='https://unpkg.com/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
-	<link rel="stylesheet" type="text/css" href="css/front.css">
+	<link rel="stylesheet" type="text/css" href="./css/front.css">
 </head>
 <body>
 
@@ -14,8 +14,6 @@
   <a href="userlogin.html">User Login</a>
   <a href="#admin">Admin Login</a>
 </div> -->
-
-
 
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
   <a class="navbar-brand" href="#"></a>
@@ -26,7 +24,7 @@
   <div class="collapse navbar-collapse" id="navbarSupportedContent">
     <ul class="navbar-nav mr-auto">
       <li class="nav-item active">
-        <a class="nav-link" href="userlogin.html"><box-icon name='log-in'></box-icon>User</a>
+        <a class="nav-link" href="userlogin.html"><box-icon name='log-in'></box-icon>Candidate</a>
       </li>
 
 
@@ -49,16 +47,16 @@
 <div class="container" id="candidateForm">
 
 	<form action="insertCandidate.php" method="post">
-			<h3 class="text-center">Registration Form</h3>
+			<h3 class="text-center"><u>Registration Form</u></h3>
 
 			<div class="row">
 				<div class="form-group col-md-6">
 					<label>First Name: </label>
-					<input type="text" name="fname" required placeholder="First Name" id="fname">
+					<input type="text" name="fname" required placeholder="" id="fname">
 				</div>
 				<div class="form-group col-md-6">
 					<label>Last Name:</label>
-					<input type="text" name="lname" required placeholder="Last Name" id="lname">
+					<input type="text" name="lname" required placeholder="" id="lname">
 				</div>
 			</div>
 
@@ -118,8 +116,8 @@
 						<select id="designation" name="designation" id="designation">
 						  <option value="">---select---</option>
 						  <option value="developer">Developer</option>
-						  <option value="digital marketing">Digital Marketing</option>
-						  <option value="software testing">Software Testing</option>
+						  <option value="Digital Marketing">Digital Marketing</option>
+						  <option value="Software Testing">Software Testing</option>
 						</select>
 				</div>
 			</div>
@@ -132,16 +130,16 @@
 
 				<div class="form-group col-md-6">
 					<label>Password:</label>
-					<input type="Password" name="password" size="30" id="password">
+					<input type="password" name="password" size="30" id="password">
 				</div>
 			</div>
-
+<!-- <input type="reset" value="reset"> -->
 
 			<button id="candidateBtn" type="submit" class="btn btn-success">Submit
 				</button>
-			<a class="btn btn-primary" href="userlogin.html">Sign In</a>
+			<a class="btn btn-primary" href="userlogin_view.php">Sign In</a>
 
-				
+			
 </form>
 </div>
 <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>

@@ -5,23 +5,43 @@
 	<link rel="stylesheet" type="text/css" href="css/front.css">
 	<title></title>
 </head>
-<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <a class="navbar-brand" href="#"></a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
 
-<div class="topnav">
-  <a href="#logout">Logout &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp</a>
-  <a href="#user">Result &nbsp&nbsp&nbsp&nbsp</a>
-  <a href="#admin">Test &nbsp&nbsp&nbsp&nbsp</a>
+  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+    <ul class="navbar-nav mr-auto">
+      <li class="nav-item active">
+        <a class="nav-link" href="#"><box-icon name='log-in'></box-icon>Test&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp</a>
+      </li>
 
-</div>
+
+       <li class="nav-item active">
+        <a class="nav-link"  href="#"><box-icon name='log-in'></box-icon>Result&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp</a>
+      </li>
+
+      <li class="nav-item active">
+        <a class="nav-link"  href="logout.php"><box-icon name='log-in'></box-icon>Logout&nbsp&nbsp&nbsp</a>
+      </li>
+     
+      
+    </ul>
+    
+  </div>
+</nav>
+
 <div id="img-container">
 	<div class="img">
-	<img src="pptcva.png">
+		<img src="pptcva.png">
+	</div>
 </div>
+<br>
 
-</div><br>
-
-<h1>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<u>Result</u></h1>
-
+<div class="result">
+<h1 class="text-center"><font color=white>Result</font></h1>
+</div>
 
 
 
@@ -100,7 +120,7 @@ $sql = "update candidatetest
 
 if(mysqli_query($conn,$sql))
 {
-	echo"<h3>Good Luck!!</h3>";
+	echo"<h3><font color=white>Good Luck!!</font></h3>";
 	$sql="SELECT candidateID,aptitudeMarks,personalityMarks,TechnicalMarks FROM candidatetest WHERE candidateID=$candidateID";
 
 	$res = mysqli_query($conn, $sql);
@@ -118,7 +138,7 @@ if(mysqli_query($conn,$sql))
 						where candidateID = $candidateID";
 				if(mysqli_query($conn,$sql2))
 				{
-					echo "<h1>Cleared</h1>";
+					echo "<h1><font color=white>Cleared</font></h1>";
 				}
 				else
 					echo"Error".mysqli_error($conn);
@@ -130,7 +150,7 @@ if(mysqli_query($conn,$sql))
 			$sql2 = "update candidatetest set totalMarks =  $totalMarks where candidateID = $candidateID";
 			if(mysqli_query($conn,$sql2))
 				{
-					echo "<h3>Not Cleared</h3>";
+					echo "<h3><font color=white>Not Cleared</font></h3>";
 				}
 			else
 				echo"Error".mysqli_error($conn);

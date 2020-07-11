@@ -6,17 +6,37 @@
 	<title>Aptitude Test</title>
 </head>
 <body>
-<div class="topnav">
-  <a href="#logout">Logout</a>
-  <a href="#user">Result</a>
-  <a href="#admin">Test</a>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <a class="navbar-brand" href="#"></a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
 
-</div>
+  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+    <ul class="navbar-nav mr-auto">
+      <li class="nav-item active">
+        <a class="nav-link" href="logout.php"><box-icon name='log-in'></box-icon>Logout&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp</a>
+      </li>
+
+
+       <li class="nav-item active">
+        <a class="nav-link"  href="#"><box-icon name='log-in'></box-icon>Result&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp</a>
+      </li>
+
+      <li class="nav-item active">
+        <a class="nav-link"  href="#"><box-icon name='log-in'></box-icon>Test&nbsp&nbsp&nbsp</a>
+      </li>
+     
+      
+    </ul>
+    
+  </div>
+</nav>
+
 <div id="img-container">
 	<div class="img">
-	<img src="pptcva.png">
-</div>
-
+		<img src="pptcva.png">
+	</div>
 </div>
 
 <div class="container" id="aptitudeTestForm">
@@ -54,7 +74,7 @@ while($row = $result->fetch_assoc())
 	}
 	
 	?>
-<button type="submit" class="btn btn-success">Submit</button>
+<button type="submit" id="aptitudeBtn" class="btn btn-success">Submit</button>
 </form>	
 
 </div>

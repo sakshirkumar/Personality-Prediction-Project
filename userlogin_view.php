@@ -1,3 +1,9 @@
+<?php 
+session_start();
+session_destroy();
+
+?>
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -7,34 +13,53 @@
 </head>
 <body>
 
-<div class="topnav">  
-  <a href="#user">User Login</a>
-  <a href="#admin">Admin Login</a>
-</div>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <a class="navbar-brand" href="#"></a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+    <ul class="navbar-nav mr-auto">
+     <!--  <li class="nav-item active">
+        <a class="nav-link" href="userlogin.html"><box-icon name='log-in'></box-icon>User</a>
+      </li> -->
+
+
+       <li class="nav-item active">
+        <a class="nav-link" id="admin-nav" href="adminLogin.html"><box-icon name='log-in'></box-icon>Admin</a>
+      </li>
+     
+      
+    </ul>
+    
+  </div>
+</nav>
 
 <div id="img-container">
 	<div class="img">
 		<img src="pptcva.png">
-	</div>	
+	</div>
 </div>
 
 <div class="container" id="userLogin">
-<form>
+<form action="userLogin.php" method="post">
 <div class="login">
-	<h1 class="text-center">User Login</h1>
-	<hr>
+	<!-- <h1 class="text-center">Candidate Login</h1><br> -->
+	<!-- <hr> -->
 	<div class="form-group" >
-		<label>Username</label>
-		<input type="text" name="admin" placeholder="Username" id="admin">
+		<!-- <label>Username</label> -->
+		<input type="text" name="user" placeholder="Username" id="user">
 	</div>
 	<div class="form-group">
-		<label>Password</label>
+		<!-- <label>Password</label> -->
 		<input type="Password" name="password" placeholder="Password" id="password">
 	</div>
 	
 		<button id="userloginBtn" type="submit" class="btn btn-info">Login</button>
 
 	<div class="form-group" id="sign">
+		<label style="font-size: 18px" >Not a member?</label>
 		<!-- <p>Not a member???</p>  -->
 		<a href="candidateForm.php">Sign Up</a>
 	</div>

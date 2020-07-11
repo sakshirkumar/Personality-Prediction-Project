@@ -92,12 +92,31 @@ a.nav-link {
 
 #candidateForm h3 {
   margin-bottom: 30px;
+  color: white;
 }
 
 #candidateForm .form-group,a {
   padding-left: 0px;
 }
 
+/*#male {
+  width: 20px;
+}
+ #female {
+  width: 20px;*/
+ 
+select {
+  width:98%;
+  padding:15px 0px 15px 8px;
+  border-radius:5px;
+  box-shadow:inset 4px 6px 10px -4px rgba(0,0,0,0.3), 0 1px 1px -1px rgba(255,255,255,0.3);
+  background:rgba(0,0,0,0.2);
+  @include disable;
+  border:1px solid rgba(0,0,0,1);
+  margin-bottom:10px;
+  color:#6E6E6E;
+  text-shadow:#000 0px 1px 5px;
+}
 input[type="text"],input[type="email"],input[type="number"],input[type="password"]{
   width:98%;
   padding:15px 0px 15px 8px;
@@ -196,7 +215,7 @@ input[type="submit"]:hover{
 
 #designation {
   margin-left: 11px;
-  width: 60%;
+  width: 30%;
 }
 
 #num {
@@ -232,9 +251,22 @@ input[type="submit"]:hover{
 /**************End of candidatePage.php**************************/
 
 /******************userlogin.html********************************/
+/*.img {
+  padding: 10px;
+}*/
+
+#img-container img{
+    padding: 10px 10px 10px 10px;
+    background-color: #4b3a75;
+}
+
 #userLogin {
   display: flex;
   width: 800px;
+}
+
+#userLogin h1 {
+  color: grey;
 }
 
 #userLogin form {
@@ -245,8 +277,9 @@ input[type="submit"]:hover{
   width: 550px;
   font-size: 1.5em;
   /*background-color: lightgray;*/
-  border-radius: 10px;
-  border: 5px black solid;  
+  /*border-radius: 10px;
+  border: 5px black solid;  */
+  color: white;
 }
 
 
@@ -265,29 +298,95 @@ input[type="submit"]:hover{
   padding-left: 90px;
 }
 
-#userLogin #admin {
-  margin-left: 20px;
-  width: 50%;
+#userLogin #user {
+  margin-left: 27px;
+  width: 70%;
 }
 
 #userLogin #password {
   margin-left: 27px;
-  width: 50%;
+  width: 70%;
 }
 
 #sign a {
   font-size: 0.7em;
+  margin-left: 27px;
 }
 
 /*#user p{
   font-size: 0.7em;
 }*/
 
-#userLogin button {
-  margin-left: 180px;
+#userloginBtn {
+  margin-left: 160px;
   width: 40%;
 }
 /**********************End of userlogin.html*********************/
+/**********************adminlogin.html*********************/
+
+#admnLogin {
+  display: flex;
+  width: 800px;
+}
+
+#adminLogin h1 {
+  color: grey;
+}
+
+#adminLogin form {
+  display: flex;
+  flex-direction: column;
+  margin: 20px auto 20px auto;
+  padding: 20px 0 20px 0;
+  width: 550px;
+  font-size: 1.5em;
+  /*background-color: lightgray;*/
+  /*border-radius: 10px;
+  border: 5px black solid;  */
+  color: white;
+}
+
+
+#adminLogin h3 {
+  font-size: 1.5em;
+  margin-bottom: 5px;
+}
+
+#adminLogin hr {
+  color: black;
+  border: 1.5px solid black;
+  width: 100%;
+}
+
+#adminLogin .form-group {
+  padding-left: 90px;
+}
+
+#adminLogin #admin {
+  margin-left: 27px;
+  width: 70%;
+}
+
+#adminLogin #password {
+  margin-left: 27px;
+  width: 70%;
+}
+
+#sign a {
+  font-size: 0.7em;
+  margin-left: 27px;
+}
+
+/*#user p{
+  font-size: 0.7em;
+}*/
+
+#adminloginBtn {
+  margin-left: 160px;
+  width: 40%;
+}
+
+/**********************End of adminlogin.html*********************/
 
 /***********************start of jobdetails.html****************/
 
@@ -356,6 +455,7 @@ input[type="submit"]:hover{
   display: flex;
   flex-direction: column;
   width: 800px;
+  color: white;
 }
 
 #aptitudeTestForm h3 {
@@ -370,7 +470,7 @@ input[type="submit"]:hover{
   padding: 20px 10px 20px 10px;
   /*justify-content: flex-start;*/
   /*padding-left: 0px;*/
-  border: 2px solid black;
+  /*border: 2px solid black;*/
 }
 
 #aptitudeTestForm label{
@@ -380,6 +480,14 @@ input[type="submit"]:hover{
 #aptitudeTestForm ol {
   list-style-type: none;
 }
+
+#aptitudeBtn {
+  margin-top: 20px;
+  width: 50%;
+  margin-left: 50%;
+  /*advanced css ignore*/
+  transform: translate(-50%);
+}
 /**********************End of aptitudeTestform.php**********************/
 
 /**********************PersonalityTestform.php**********************/
@@ -388,6 +496,8 @@ input[type="submit"]:hover{
   display: flex;
   flex-direction: column;
   width: 800px;
+  color: white;
+
 }
 
 #personalityTestForm h3 {
@@ -402,7 +512,7 @@ input[type="submit"]:hover{
   padding: 20px 10px 20px 10px;
   /*justify-content: flex-start;*/
   /*padding-left: 0px;*/
-  border: 2px solid black;
+  /*border: 2px solid black;*/
 }
 
 #personalityTestForm label{
@@ -413,6 +523,14 @@ input[type="submit"]:hover{
   list-style-type: none;
 }
 
+#personalityBtn {
+  margin-top: 20px;
+  width: 50%;
+  margin-left: 50%;
+  /*advanced css ignore*/
+  transform: translate(-50%);
+}
+
 /**********************End of personalityTestform.php**********************/
 
 /**********************technicalTestform.php**********************/
@@ -421,6 +539,8 @@ input[type="submit"]:hover{
   display: flex;
   flex-direction: column;
   width: 800px;
+  color: white;
+
 }
 
 #technicalTestForm h3 {
@@ -435,7 +555,7 @@ input[type="submit"]:hover{
   padding: 20px 10px 20px 10px;
   /*justify-content: flex-start;*/
   /*padding-left: 0px;*/
-  border: 2px solid black;
+  /*border: 2px solid black;*/
 }
 
 #technicalTestForm label{
@@ -446,7 +566,27 @@ input[type="submit"]:hover{
   list-style-type: none;
 }
 
+#technicalBtn {
+  margin-top: 20px;
+  width: 50%;
+  margin-left: 50%;
+  /*advanced css ignore*/
+  transform: translate(-50%);
+}
+
 /**********************End of technicalTestform.php**********************/
+
+/********************** checktechnicaltest.php**********************/
+
+.result h1 {
+  margin-right: 50px;
+ /* background-color: blue;*/
+}
+
+
+/**********************End of checktechnicalTest.php**********************/
+
+
 /**********************End of prefferedcv.html**********************/
 
 #jid {

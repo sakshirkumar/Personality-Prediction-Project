@@ -62,7 +62,7 @@ while ($row = $res->fetch_assoc())
 	}
 }
 
-echo"<h1>You scored ".$marks." & candidateID is ".$_SESSION["candidateID"]."</h1>";
+// echo"<h1>You scored ".$marks." & candidateID is ".$_SESSION["candidateID"]."</h1>";
 
 $candidateID = $_SESSION["candidateID"];
 
