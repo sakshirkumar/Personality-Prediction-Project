@@ -14,18 +14,20 @@
 
   <div class="collapse navbar-collapse" id="navbarSupportedContent">
     <ul class="navbar-nav mr-auto">
-      <li class="nav-item active">
-        <a class="nav-link" href="logout.php"><box-icon name='log-in'></box-icon>Logout&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp</a>
+      
+    	<li class="nav-item active">
+        <a class="nav-link"  href="#"><box-icon name='log-in'></box-icon>Test&nbsp&nbsp&nbsp</a>
       </li>
 
-
-       <li class="nav-item active">
+       <li class="nav-item">
         <a class="nav-link"  href="#"><box-icon name='log-in'></box-icon>Result&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp</a>
       </li>
 
-      <li class="nav-item active">
-        <a class="nav-link"  href="#"><box-icon name='log-in'></box-icon>Test&nbsp&nbsp&nbsp</a>
+      <li class="nav-item">
+        <a class="nav-link" href="logout.php"><box-icon name='log-in'></box-icon>Logout&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp</a>
       </li>
+
+      
      
       
     </ul>
