@@ -15,7 +15,6 @@ while ($row = $res->fetch_assoc())
 		$count=1;
 		$_SESSION["candidateID"]=$row["candidateID"];
 		$_SESSION["designation"]=$row["designation"];
-
 	}
 	
 }

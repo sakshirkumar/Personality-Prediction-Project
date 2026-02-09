@@ -3,7 +3,7 @@
 <head>
 	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
 	<link rel="stylesheet" type="text/css" href="css/front.css">
-	<title></title>
+	<title>PPTCVA</title>
 </head>
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
   <a class="navbar-brand" href="#"></a>
@@ -19,7 +19,7 @@
 
 
        <li class="nav-item active">
-        <a class="nav-link"  href="#"><box-icon name='log-in'></box-icon>Result&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp</a>
+        <a class="nav-link"  href="result.php"><box-icon name='log-in'></box-icon>Result&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp</a>
       </li>
 
       <li class="nav-item active">
@@ -120,45 +120,8 @@ $sql = "update candidatetest
 
 if(mysqli_query($conn,$sql))
 {
-	echo"<h3><font color=white>Good Luck!!</font></h3>";
-	$sql="SELECT candidateID,aptitudeMarks,personalityMarks,TechnicalMarks FROM candidatetest WHERE candidateID=$candidateID";
-
-	$res = mysqli_query($conn, $sql);
-	$totalMarks = 0;
-	while ($row = $res->fetch_assoc()) 
-	{
-		$totalMarks = $totalMarks + $row["aptitudeMarks"] + $row["personalityMarks"] + $row["TechnicalMarks"];
-		if($totalMarks>=25)
-		{
-			if($row["aptitudeMarks"]>=8 && $row["personalityMarks"]>=8 && $row["TechnicalMarks"]>=8 )
-			{
-				$sql2 = "update candidatetest 
-						set totalMarks =  $totalMarks,
-						clear = 'Yes'
-						where candidateID = $candidateID";
-				if(mysqli_query($conn,$sql2))
-				{
-					echo "<h1><font color=white>Cleared</font></h1>";
-				}
-				else
-					echo"Error".mysqli_error($conn);
-			}
-
-		}
-		else
-		{
-			$sql2 = "update candidatetest set totalMarks =  $totalMarks where candidateID = $candidateID";
-			if(mysqli_query($conn,$sql2))
-				{
-					echo "<h3><font color=white>Not Cleared</font></h3>";
-				}
-			else
-				echo"Error".mysqli_error($conn);
-		}
-	}
-
-	// header("Location: techincalTestForm.php");
-	}
+	echo "Evaluation completed successfully<br>Click on <a href='result.php'> Results </a>to check the score";
+}
 	else{
 	echo"Error".mysqli_error($conn);
 	}

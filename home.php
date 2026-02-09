@@ -65,7 +65,7 @@
 
 
        <li class="nav-item active">
-        <a class="nav-link"  href="#"><box-icon name='log-in'></box-icon>Result&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp</a>
+        <a class="nav-link"  href="result.php"><box-icon name='log-in'></box-icon>Result&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp</a>
       </li>
 
       <li class="nav-item active">
